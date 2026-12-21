@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Claudio Schiminsky 👋</h1>
+<h1 align="center">Olá, eu sou o Claudio Schiminsky Junior 👋</h1>
 <p align="center">
   Desenvolvedor Front-end com foco em e-commerce • Contribuidor de homebrew pro Nintendo Switch • Poá, SP 🇧🇷
 </p>
