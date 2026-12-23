@@ -36,7 +36,7 @@ Painel leve pra Windows que **troca vários programas pesados de fabricantes por
 Colaboro com o time do tico, um frontend de emulação pra Switch e desktop. Minhas contribuições:
 - **Módulo de RPG Maker:** suporte a RPG Maker 2000/2003 e XP/VX/VX Ace num homebrew só (`.nro`), usando EasyRPG e mkxp-z como cores libretro e o mesmo overlay e padrão de navegação dos cores oficiais. Cada jogo é um arquivo na pasta de ROMs, sem configuração manual pro usuário final. Estou trabalhando no suporte a MV/MZ, com foco em performance
 - **Módulo de ScummVM:** core libretro compilado pro Switch, com cursor de mouse controlado pelo analógico e pela tela de toque, testado em clássicos de point-and-click (em testes com a comunidade)
-- **Versão Windows do app desktop:** sou o responsável pela plataforma Windows, incluindo builds, empacotamento e o port dos cores de emulação (validado primeiro com o core de GBA)
+- **Versão Windows do app desktop:** sou o responsável pela plataforma Windows, incluindo builds, empacotamento e o port dos cores de emulação
 - **Rede social do tico:** lista de amigos, feed com abas de amigos e da rede inteira, posts de status com texto e prints de jogos, curtidas e comentários, e uma API pra postar direto do console
 - Builds de teste com a comunidade, coleta de feedback e documentação de dicas e homebrews do ecossistema
 
@@ -46,7 +46,7 @@ Colaboro com o time do tico, um frontend de emulação pra Switch e desktop. Min
 ### 🔬 Engenharia reversa e outros
 - **Dragon Quest IX no Switch**: estudo de descompilação (Ghidra) pra adaptar o jogo de duas telas do DS pra uma tela só
 - **stick-fix**: sysmodule pro Switch (libnx) que compensa falhas do analógico
-- **Mods de Dragon Quest Builders 2** (Switch e PC): limite de moradores e áreas de povoado maiores
+- **Mods de Dragon Quest Builders 2** (Switch e PC): limite de moradores
 - **Dungeons of Minsky**: RPG autoral; comecei em C++/SDL2 e estou refazendo em **Godot 4** como ARPG misturando Ragnarok e Diablo
 
 ---
