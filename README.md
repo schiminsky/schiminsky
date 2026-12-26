@@ -77,8 +77,8 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
   <tr>
     <td width="42%" rowspan="2"><a href="https://github.com/ticohq/tico"><img src="./assets/prints/tico.jpg" alt="Tela inicial do tico" width="100%"></a></td>
     <td valign="top">
-      <h3><a href="https://github.com/ticohq/tico">🎮 tico</a></h3>
-      Frontend de emulação para Switch e desktop (<a href="https://ticoverse.com">ticoverse.com</a>). Faço parte do time e cuido da <b>versão para Windows</b>.
+      <h3><a href="https://github.com/ticohq/tico">🎮 tico</a> <sub>· contribuidor</sub></h3>
+      Frontend de emulação para Switch e desktop, criado pelo time do <a href="https://github.com/ticohq">ticohq</a> (<a href="https://ticoverse.com">ticoverse.com</a>). Sou contribuidor do projeto e cuido da <b>versão para Windows</b>.
       <ul>
       <li>Módulos de RPG Maker e ScummVM</li>
       <li>Builds, empacotamento e port dos cores para Windows</li>
@@ -95,8 +95,8 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
   <tr>
     <td width="42%" rowspan="2"><a href="https://github.com/autorunhq/autorun"><img src="./assets/prints/autorun.jpg" alt="Launcher do Autorun no Switch" width="100%"></a></td>
     <td valign="top">
-      <h3><a href="https://github.com/autorunhq/autorun">🕹️ Autorun</a></h3>
-      Jogos de PC (Windows) rodando no Switch via wine-nx. Ajudo com correções de compatibilidade de jogos e nas issues do repositório oficial.
+      <h3><a href="https://github.com/autorunhq/autorun">🕹️ Autorun</a> <sub>· contribuidor</sub></h3>
+      Projeto do <a href="https://github.com/autorunhq">autorunhq</a> que roda jogos de PC (Windows) no Switch via wine-nx. Sou contribuidor: ajudo com correções de compatibilidade de jogos e nas issues do repositório oficial.
     </td>
   </tr>
   <tr>
