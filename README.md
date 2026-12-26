@@ -152,8 +152,6 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
 
 ## Stack
 
-Front-end primeiro, mas uso a ferramenta que resolve o problema. Passe o mouse nos ícones para ver o nome.
-
 <table>
   <tr>
     <td width="24%"><b>Front-end</b></td>
