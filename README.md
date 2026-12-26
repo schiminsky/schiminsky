@@ -9,7 +9,7 @@
   <a href="https://ticoverse.com"><img src="https://img.shields.io/badge/ticoverse.com-E60012?style=flat-square&logo=nintendoswitch&logoColor=white" alt="ticoverse.com"></a>
 </p>
 
-Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-commerce**. Trabalho principalmente com **VTEX IO, FastStore, React e TypeScript**, para clientes de varejo, farmácia, alimentos, moda e clubes de benefícios, em **VTEX e Nuvemshop**. Fora do expediente, faço ferramentas para Windows em Rust e homebrew para Nintendo Switch.
+Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-commerce**. Trabalho principalmente com **VTEX IO, FastStore, React e TypeScript**, para clientes de varejo, farmácia, alimentos, moda e clubes de benefícios, em **VTEX e Nuvemshop**. No meu tempo livre, gosto de desenvolver homebrew para o Nintendo Switch e ferramentas para Windows em Rust.
 
 ## Experiência em e-commerce
 
@@ -56,51 +56,64 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/schiminsky/xiby-shield"><img src="./assets/prints/xiby-shield.jpg" alt="Tela do Xiby Shield" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/ticohq/tico"><img src="./assets/prints/tico.jpg" alt="Tela inicial do tico" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="42%" rowspan="2"><a href="https://github.com/schiminsky/xiby-shield"><img src="./assets/prints/xiby-shield.jpg" alt="Tela do Xiby Shield" width="100%"></a></td>
+    <td valign="top">
       <h3><a href="https://github.com/schiminsky/xiby-shield">🛡️ Xiby Shield</a></h3>
-      Painel leve para Windows que <b>troca vários programas pesados de fabricantes por um app só</b>, gastando o mínimo de RAM.
+      Um painel leve para Windows que <b>reúne num app só</b> o que antes exigia vários programas pesados de fabricante, usando o mínimo de RAM.
       <ul>
-        <li>Temperaturas de CPU (PawnIO / MSR) e GPU (NVML)</li>
-        <li>RGB <b>direto no hardware</b> (memórias, GPU via I2C/NvAPI, teclado e mouse Razer), sem OpenRGB nem Synapse</li>
-        <li>DPI, macros e modo jogo para teclado e mouse</li>
-        <li>RAM por app, git dos projetos, post-its, Spotify, Steam, WSL e console via FTP</li>
+      <li>Temperatura de CPU (PawnIO / MSR) e GPU (NVML)</li>
+      <li>RGB <b>direto no hardware</b> (memórias, GPU via I2C/NvAPI, teclado e mouse Razer), sem depender de OpenRGB ou Synapse</li>
+      <li>DPI, macros e modo jogo para teclado e mouse</li>
+      <li>RAM por app, git dos projetos, post-its, Spotify, Steam, WSL e o Switch via FTP</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="bottom"><sub>Rust · Slint · Windows · MIT · <b>v0.1.0</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="42%" rowspan="2"><a href="https://github.com/ticohq/tico"><img src="./assets/prints/tico.jpg" alt="Tela inicial do tico" width="100%"></a></td>
+    <td valign="top">
       <h3><a href="https://github.com/ticohq/tico">🎮 tico</a></h3>
-      Frontend de emulação para Nintendo Switch e desktop (<a href="https://ticoverse.com">ticoverse.com</a>). Colaboro com o time e sou o <b>responsável pela plataforma Windows</b>.
+      Frontend de emulação para Switch e desktop (<a href="https://ticoverse.com">ticoverse.com</a>). Faço parte do time e cuido da <b>versão para Windows</b>.
       <ul>
-        <li>Módulos de RPG Maker e ScummVM</li>
-        <li>Builds, empacotamento e port dos cores para Windows</li>
-        <li>Rede social do tico (amigos, feed, posts com prints)</li>
+      <li>Módulos de RPG Maker e ScummVM</li>
+      <li>Builds, empacotamento e port dos cores para Windows</li>
+      <li>Rede social do tico (amigos, feed, posts com prints)</li>
       </ul>
     </td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://skillicons.dev/icons?i=rust" height="28" alt="Rust" title="Rust"> <img src="https://skillicons.dev/icons?i=windows" height="28" alt="Windows" title="Windows"><br><sub>Rust · Slint · Windows · MIT · <b>v0.1.0</b></sub></td>
-    <td width="50%"><img src="https://skillicons.dev/icons?i=c" height="28" alt="C" title="C"> <img src="https://skillicons.dev/icons?i=cpp" height="28" alt="C++" title="C++"> <img src="./assets/icons/libretro.svg" height="28" alt="libretro" title="libretro"> <img src="./assets/icons/libnx.svg" height="28" alt="Switch homebrew (libnx)" title="Switch homebrew (libnx)"><br><sub>C/C++ · libretro · Switch e desktop · colaborador</sub></td>
+    <td valign="bottom"><sub>C/C++ · libretro · Switch e desktop · colaborador</sub></td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="50%"><a href="https://github.com/autorunhq/autorun"><img src="./assets/prints/autorun.jpg" alt="Launcher do Autorun no Switch" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/schiminsky/metrics-dashboard"><img src="./assets/prints/metrics-dashboard.jpg" alt="Tela do metrics-dashboard" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="42%" rowspan="2"><a href="https://github.com/autorunhq/autorun"><img src="./assets/prints/autorun.jpg" alt="Launcher do Autorun no Switch" width="100%"></a></td>
+    <td valign="top">
       <h3><a href="https://github.com/autorunhq/autorun">🕹️ Autorun</a></h3>
-      Jogos de PC (Windows) rodando no Nintendo Switch via wine-nx. Contribuo com correções de compatibilidade de jogos e em issues do repositório oficial.
+      Jogos de PC (Windows) rodando no Switch via wine-nx. Ajudo com correções de compatibilidade de jogos e nas issues do repositório oficial.
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="bottom"><sub>C · wine-nx · Nintendo Switch · contribuidor</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="42%" rowspan="2"><a href="https://github.com/schiminsky/metrics-dashboard"><img src="./assets/prints/metrics-dashboard.jpg" alt="Tela do metrics-dashboard" width="100%"></a></td>
+    <td valign="top">
       <h3><a href="https://github.com/schiminsky/metrics-dashboard">📊 Testes de front-end</a></h3>
       Desafios técnicos públicos: <a href="https://github.com/schiminsky/metrics-dashboard">metrics-dashboard</a> (Next.js, na imagem), <a href="https://github.com/schiminsky/teste-wicomm">teste-wicomm</a> (VTEX IO) e <a href="https://github.com/schiminsky/teste-front-end">teste-front-end</a> (React).
     </td>
   </tr>
   <tr>
-    <td width="50%"><img src="https://skillicons.dev/icons?i=c" height="28" alt="C" title="C"> <img src="./assets/icons/libnx.svg" height="28" alt="Switch homebrew (libnx)" title="Switch homebrew (libnx)"><br><sub>C · wine-nx · Nintendo Switch · contribuidor</sub></td>
-    <td width="50%"><img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="./assets/icons/vtex.svg" height="28" alt="VTEX IO" title="VTEX IO"> <img src="https://skillicons.dev/icons?i=sass" height="28" alt="Sass" title="Sass"><br><sub>TypeScript · Next.js · React · VTEX IO · SCSS</sub></td>
+    <td valign="bottom"><sub>TypeScript · Next.js · React · VTEX IO · SCSS</sub></td>
   </tr>
 </table>
 
@@ -109,44 +122,44 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
 <table>
   <tr>
     <td width="34%"><b>Módulo RPG Maker</b></td>
-    <td>RPG Maker 2000/2003 e XP/VX/VX Ace num homebrew só (<code>.nro</code>), com EasyRPG e mkxp-z como cores libretro e o mesmo overlay e navegação dos cores oficiais. Cada jogo é um arquivo na pasta de ROMs, sem configuração manual. Suporte a MV/MZ em andamento, com foco em performance</td>
+    <td>Um único homebrew (<code>.nro</code>) que roda RPG Maker 2000/2003 e XP/VX/VX Ace, usando EasyRPG e mkxp-z como cores libretro, com o mesmo overlay e navegação dos cores oficiais. Basta colocar o jogo na pasta de ROMs, sem nenhuma configuração. Agora estou trabalhando no suporte a MV/MZ, com foco em performance</td>
   </tr>
   <tr>
     <td width="34%"><b>Módulo ScummVM</b></td>
-    <td>Core libretro compilado para o Switch, com cursor controlado pelo analógico e pela tela de toque, testado em clássicos de point-and-click (em testes com a comunidade)</td>
+    <td>Core libretro compilado para o Switch, com o cursor controlado pelo analógico e pela tela de toque. Testado em clássicos de point-and-click e, no momento, em testes com a comunidade</td>
   </tr>
   <tr>
     <td width="34%"><b>Versão Windows</b></td>
-    <td>Responsável pela plataforma: builds, empacotamento e port dos cores de emulação</td>
+    <td>Cuido da plataforma: builds, empacotamento e port dos cores de emulação</td>
   </tr>
   <tr>
     <td width="34%"><b>Rede social</b></td>
-    <td>Lista de amigos, feed com abas de amigos e da rede inteira, posts de status com texto e prints, curtidas, comentários e API para postar direto do console</td>
+    <td>Lista de amigos, feed com abas (amigos e rede inteira), posts de status com texto e prints de jogos, curtidas, comentários e uma API para postar direto do console</td>
   </tr>
   <tr>
     <td width="34%"><b>Comunidade</b></td>
-    <td>Builds de teste, coleta de feedback e documentação de dicas e homebrews do ecossistema</td>
+    <td>Publico builds de teste, reúno o feedback da comunidade e documento dicas e homebrews do ecossistema</td>
   </tr>
 </table>
 
-## Engenharia reversa e outros
+## Engenharia reversa e outros projetos
 
 <table>
   <tr>
     <td width="34%"><b>🐉 Dragon Quest IX no Switch</b></td>
-    <td>Estudo de descompilação (Ghidra) para levar o jogo de duas telas do DS para uma tela só</td>
+    <td>Estudando a descompilação (Ghidra) para adaptar o jogo de duas telas do DS para uma tela só no Switch</td>
   </tr>
   <tr>
     <td width="34%"><b>🎛️ stick-fix</b></td>
-    <td>Sysmodule para Switch (libnx) que compensa falhas do analógico</td>
+    <td>Sysmodule (libnx) que compensa falhas do analógico</td>
   </tr>
   <tr>
     <td width="34%"><b>🧱 Mods de Dragon Quest Builders 2</b></td>
-    <td>Switch e PC: limite de moradores maior</td>
+    <td>Switch e PC: aumentei o limite de moradores das vilas</td>
   </tr>
   <tr>
     <td width="34%"><b>⚔️ Dungeons of Minsky</b></td>
-    <td>RPG autoral; começou em C++/SDL2 e está sendo refeito em <b>Godot 4</b> como ARPG entre Ragnarok e Diablo</td>
+    <td>Meu RPG autoral. Comecei em C++/SDL2 e agora estou refazendo em <b>Godot 4</b> como um ARPG misturando Ragnarok e Diablo</td>
   </tr>
 </table>
 
@@ -183,4 +196,4 @@ Front-end primeiro, mas uso a ferramenta que resolve o problema. Passe o mouse n
 
 ## Vamos conversar
 
-Aberto a projetos de e-commerce e front-end, e sempre a fim de trocar ideia sobre homebrew. Me chama no [LinkedIn](https://www.linkedin.com/in/schiminsky) ou por [e-mail](mailto:schiminsky@gmail.com).
+Aberto a projetos de e-commerce e front-end. E se quiser conversar sobre homebrew, fique à vontade para chamar. Me encontra no [LinkedIn](https://www.linkedin.com/in/schiminsky) ou por [e-mail](mailto:schiminsky@gmail.com).
