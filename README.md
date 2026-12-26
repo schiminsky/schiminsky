@@ -69,7 +69,26 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
     </td>
   </tr>
   <tr>
-    <td valign="bottom"><sub>Rust · Slint · Windows · MIT · <b>v0.1.0</b></sub></td>
+    <td valign="bottom"><sub>Rust · Slint · Windows · GPL 3 · <b>v0.1.0</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="42%" rowspan="2"><a href="https://github.com/schiminsky/xiby-smooth"><img src="./assets/prints/xiby-smooth.jpg" alt="Xiby Smooth: a faixa no topo da tela, o painel inicial com o Spotify tocando e o painel das temperaturas" width="100%"></a></td>
+    <td valign="top">
+      <h3><a href="https://github.com/schiminsky/xiby-smooth">🛡️ Xiby Smooth</a></h3>
+      A minha versão do <a href="https://github.com/fursonek/smooth">Smooth</a>, do <a href="https://github.com/fursonek">fursonek</a>: a barra de tarefas do Windows 11 virou uma <b>faixa no topo da tela</b>, pensada para monitor ultrawide, com o que eu usava no Xiby Shield.
+      <ul>
+      <li>Logo editável com os ícones das Nerd Fonts e os apps no centro</li>
+      <li>Temperaturas de CPU e GPU, com o calor de cada núcleo</li>
+      <li>RGB, DPI, macros e modo jogo direto no hardware</li>
+      <li>Spotify embutido nos controles de mídia do Windows e volume por app na roda do mouse</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="bottom"><sub>Rust · Windows · GPL 3 · baseado no Smooth 0.6.0</sub></td>
   </tr>
 </table>
 
