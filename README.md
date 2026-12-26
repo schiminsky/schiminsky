@@ -104,19 +104,6 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="42%" rowspan="2"><a href="https://github.com/schiminsky/metrics-dashboard"><img src="./assets/prints/metrics-dashboard.jpg" alt="Tela do metrics-dashboard" width="100%"></a></td>
-    <td valign="top">
-      <h3><a href="https://github.com/schiminsky/metrics-dashboard">📊 Testes de front-end</a></h3>
-      Desafios técnicos públicos: <a href="https://github.com/schiminsky/metrics-dashboard">metrics-dashboard</a> (Next.js, na imagem), <a href="https://github.com/schiminsky/teste-wicomm">teste-wicomm</a> (VTEX IO) e <a href="https://github.com/schiminsky/teste-front-end">teste-front-end</a> (React).
-    </td>
-  </tr>
-  <tr>
-    <td valign="bottom"><sub>TypeScript · Next.js · React · VTEX IO · SCSS</sub></td>
-  </tr>
-</table>
-
 ## No tico
 
 <table>
