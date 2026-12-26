@@ -137,8 +137,8 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
     <td>Estudando a descompilação (Ghidra) para adaptar o jogo de duas telas do DS para uma tela só no Switch</td>
   </tr>
   <tr>
-    <td width="34%"><b>🎛️ stick-fix</b></td>
-    <td>Sysmodule (libnx) que compensa falhas do analógico</td>
+    <td width="34%"><b>🎛️ <a href="https://github.com/schiminsky/stick-fix">stick-fix</a></b></td>
+    <td>Sysmodule para Atmosphère (C++/libstratosphere) que intercepta o <code>hid</code> e coloca uma camada de leitura entre o analógico esquerdo e o jogo: segura o último valor bom quando o contato cai por alguns milissegundos e corta o drift perto do centro, sem afetar o sistema nem os outros controles. Acompanha o <b>stickdiag</b>, um app que grava o analógico a 200 Hz para medir as falhas, e um replay do filtro no PC sobre essas gravações</td>
   </tr>
   <tr>
     <td width="34%"><b>🧱 Mods de Dragon Quest Builders 2</b></td>
