@@ -1,17 +1,22 @@
-<a href="https://github.com/schiminsky">
+<a href="https://schiminsky.com">
   <img src="./assets/banner.png" alt="Castelo medieval em pixel art no alto de um morro, com o nome Claudio Schiminsky Junior. Front-end, e-commerce, React e homebrew de Switch." width="100%">
 </a>
 
 <p>
+  <a href="https://schiminsky.com"><img src="https://img.shields.io/badge/schiminsky.com-c6f36b?style=flat-square" alt="schiminsky.com"></a>
   <a href="https://www.linkedin.com/in/schiminsky"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/schiminsky"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="mailto:schiminsky@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:contato@schiminsky.com"><img src="https://img.shields.io/badge/contato%40schiminsky.com-D14836?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail: contato@schiminsky.com"></a>
   <a href="https://ticoverse.com"><img src="https://img.shields.io/badge/ticoverse.com-E60012?style=flat-square&logo=nintendoswitch&logoColor=white" alt="ticoverse.com"></a>
 </p>
 
 Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-commerce**. Trabalho principalmente com **VTEX IO, FastStore, React e TypeScript**, para clientes de varejo, farmácia, alimentos, moda e clubes de benefícios, em **VTEX e Nuvemshop**. No meu tempo livre, gosto de desenvolver homebrew para o Nintendo Switch e ferramentas para Windows em Rust.
 
+Meu portfólio completo, com as lojas em que trabalhei, está em **[schiminsky.com](https://schiminsky.com)**.
+
 ## Experiência em e-commerce
+
+Os prints das lojas estão no meu portfólio: [schiminsky.com](https://schiminsky.com).
 
 <table>
   <tr>
@@ -200,4 +205,4 @@ Sou o Claudio, desenvolvedor front-end de Poá (SP) com **mais de 5 anos em e-co
 
 ## Vamos conversar
 
-Aberto a projetos de e-commerce e front-end. E se quiser conversar sobre homebrew, fique à vontade para chamar. Me encontra no [LinkedIn](https://www.linkedin.com/in/schiminsky) ou por [e-mail](mailto:schiminsky@gmail.com).
+Aberto a projetos de e-commerce e front-end. E se quiser conversar sobre homebrew, fique à vontade para chamar. Me encontra no **[schiminsky.com](https://schiminsky.com)**, no [LinkedIn](https://www.linkedin.com/in/schiminsky) ou pelo e-mail [contato@schiminsky.com](mailto:contato@schiminsky.com).
