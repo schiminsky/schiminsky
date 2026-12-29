@@ -16,8 +16,6 @@ Meu portfólio completo, com as lojas em que trabalhei, está em **[schiminsky.c
 
 ## Experiência em e-commerce
 
-Os prints das lojas estão no meu portfólio: [schiminsky.com](https://schiminsky.com).
-
 <table>
   <tr>
     <td width="34%"><b>🚀 VTEX IO → FastStore (headless)</b></td>
@@ -57,7 +55,7 @@ Os prints das lojas estão no meu portfólio: [schiminsky.com](https://schiminsk
   </tr>
 </table>
 
-## Open source
+## Projetos
 
 <table>
   <tr>
