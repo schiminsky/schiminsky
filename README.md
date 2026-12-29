@@ -59,6 +59,24 @@ Meu portfólio completo, com as lojas em que trabalhei, está em **[schiminsky.c
 
 <table>
   <tr>
+    <td width="42%" rowspan="2"><a href="https://schiminsky.com"><img src="./assets/prints/schiminsky-com.jpg" alt="Página inicial do schiminsky.com, com o título Lojas, apps e ferramentas, do VTEX ao Switch" width="100%"></a></td>
+    <td valign="top">
+      <h3><a href="https://schiminsky.com">🌐 schiminsky.com</a></h3>
+      Meu site pessoal e portfólio, com as lojas em que trabalhei e os meus projetos. Fiz do zero, com um <b>CMS próprio</b> para editar o conteúdo sem mexer no código.
+      <ul>
+      <li>Tema claro e escuro</li>
+      <li>Painel <code>/admin</code> com login por senha e app autenticador</li>
+      <li>Conteúdo num banco D1, servido pelas Functions do Cloudflare Pages</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="bottom"><sub>React · TypeScript · Vite · Cloudflare Pages + D1</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="42%" rowspan="2"><a href="https://github.com/schiminsky/xiby-shield"><img src="./assets/prints/xiby-shield.jpg" alt="Tela do Xiby Shield" width="100%"></a></td>
     <td valign="top">
       <h3><a href="https://github.com/schiminsky/xiby-shield">🛡️ Xiby Shield</a></h3>
